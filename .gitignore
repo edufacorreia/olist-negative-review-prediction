@@ -52,3 +52,6 @@ outputs/feature_importance.png
 *.blg
 *.out
 *.synctex.gz
+
+# Materiais auxiliares da apresentação
+/apresentacao/.ignore/

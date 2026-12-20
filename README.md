@@ -88,6 +88,11 @@ python scripts/download_data.py
 
 O arquivo congelado corresponde ao ambiente Linux do estudo; a compatibilidade em outras plataformas não foi validada. Para detalhes de execução, verificações e limitações, consulte **[Reprodutibilidade](docs/reprodutibilidade.md)** e **[Dados](data/README.md)**.
 
+## Apresentação do estudo
+
+- [Apresentação em HTML](apresentacao/apresentacao_olist.html)
+- [Vídeo da apresentação](URL_DO_VIDEO)
+
 ## Créditos e uso dos dados
 
 Autor: Eduardo Fernando Alves Correia — UTFPR.
