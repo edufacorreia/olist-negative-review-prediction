@@ -1,0 +1,54 @@
+# Dados originais e processados
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Ambientes Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Materiais auxiliares de desenvolvimento
+notebooks/.notebooks/
+notebooks/.markdown/
+docs/.ignore/
+
+# Arquivos de configuração local
+.env
+.env.*
+*.log
+kaggle.json
+
+# Arquivos temporários
+*.tmp
+*.bak
+*~
+
+# Modelos e checkpoints serializados
+*.joblib
+*.pkl
+*.pickle
+
+# Placeholders não utilizados
+src/preprocessing.py
+src/modeling.py
+src/features.py
+src/evaluation.py
+
+outputs/results.json
+outputs/metrics.csv
+outputs/confusion_matrix.png
+outputs/feature_importance.png
+
+# Arquivos auxiliares do LaTeX
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz

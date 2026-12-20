@@ -1,0 +1,10 @@
+{
+  "status": "AVALIACAO_FINAL_CONCLUIDA",
+  "protocolo_sha256": "28c10aab9694f968b7916e41465ca04c73d1fd89d8bb711efaf14e244a981707",
+  "escores_sha256": "1b7b59ebdd298fa6c857a7ef1c40c06084f38ebf0baa9250398237a3c9b3aedd",
+  "pedidos": 13745,
+  "negativos": 1130,
+  "replicas_bootstrap_validas": 1000,
+  "modelo_principal_predefinido": "E030",
+  "teste_utilizado_para_selecao": false
+}
